@@ -1433,3 +1433,13 @@ a {
   background-color: #232323;
   overflow: hidden;
 }
+/* Justified paragraph text */
+.cid-sFF0SGinka .mbr-text,
+.cid-tKgYMNKgCj .mbr-section-subtitle DIV,
+.cid-tKh9tjAQgl .mbr-description,
+.cid-tLXzAk7hVx .item-subtitle,
+.cid-sFF3eJNZDT .mbr-text,
+.cid-tLXxW4UpG3 .mbr-text,
+.cid-tMb68MNHoW .bottom-line .mbr-text {
+  text-align: justify;
+}
